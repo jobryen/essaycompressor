@@ -1,0 +1,11 @@
+# Compressor
+numpy
+PyWavelets
+Pillow
+scikit-image
+
+# Notebooks
+matplotlib
+pandas
+scipy
+statsmodels

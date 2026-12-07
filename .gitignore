@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local test images and codec outputs
+compress_test.tmp/
+*.job
+*_uncompressed.tiff
